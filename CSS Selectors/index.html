@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <titl>CSS selectors</titl></title>
+    <style>
+       /* element selector*/
+        div{
+            /* background-color: rgb(243, 53, 53); */
+        }
+        /* Class selector */
+        .red{
+            background-color: brown;
+        }
+        /* Id selector */
+        #green{
+            background-color: rgb(90, 170, 90);
+        }
+        /* child selectors */
+        div > p {
+            color: blue;
+            background-color: red;
+        }
+        /* Descendant selector */
+         div  p {
+            color: blue;
+            background-color: red;
+         }
+        /* universal Selector */
+         *{
+          margin:0;
+          padding: 0;
+         }
+
+         /* pseudo Selector */
+         a:visited{
+            color: yellow;
+         }
+
+         a:Link {
+            color: green;
+         }
+
+         a:active{
+            background-color:red ;
+         }
+
+         a:hover{
+            background-color:yellow ;
+         }
+
+         p:first-child{
+            background-color: aqua;
+         }
+    </style>
+</head>
+<body>
+    <div class="one">
+        <p>I am first</p>
+        <p>I am second</p>
+    </div>
+    <div class="red">
+        Shree Swami Samarth
+        <article>
+            <p> i am a para</p>
+    
+        </article>
+    
+    </div>
+    <div id="green">
+        I am sakshi
+    </div>
+    <a href="https://www.google.com">Go to google</a>
+    </body>
+    
+    </html>

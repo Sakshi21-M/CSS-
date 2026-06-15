@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercise 6</title>
+    <style>
+        .logo {
+            justify-content:flex-start;
+        }
+
+        .logo img {
+            width: 164px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        
+
+        .btn{
+            font-size: 20px;
+            color: white;
+            background-color: rgb(50, 164, 164);
+            font-weight: bold;
+            border-radius: 7px;
+            padding: 12px 18px;
+            cursor: pointer;
+            justify-content: center;
+         }
+         .green{
+            background-color: rgb(115, 236, 11);
+         }
+         .flex{
+            display: flex;
+            justify-content: center;
+         }
+         .item{
+            width: 400px;
+            height: 150px;
+            padding: 5px;
+            background-color: rgb(109, 106, 106);
+            border-radius: 12px;
+            font-size: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+         }
+         .item-lang{
+            font-weight: 700;
+            padding-bottom: 36px;
+            text-align: center;
+         }
+         .grid{
+            max-width: 700vw;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            /* column-gap: 1px;
+            row-gap: 12px; */
+            gap: 12px;
+         }
+        .right ul {
+            display: flex;
+            gap: 34px;
+
+        }
+
+        .right ul li {
+            list-style: none;
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        .right ul li span {
+            padding: 0 5px;
+        }
+
+        .first {
+            display: flex;
+            flex-direction: column;
+            align-content: center;
+            align-items: center;
+            gap: 24px;
+            margin: 70px;
+            font-family: sans-serif;
+        }
+
+        .first span {
+            font-size: 34px;
+        }
+
+        .first div {
+            font-size: 30px;
+            text-align: center;
+        }
+        .small{
+            font-size: 18px;
+        }
+        .second{
+            max-width: 70vw;
+            margin: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+
+
+            <div class="logo">
+
+                <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/Frame-1-2.png" alt="">
+            </div>
+            <div class="right">
+                <ul>
+                    <li><span>Products</span> <img width="14" height="14"
+                            src="https://hugeicons.com/_next/image?url=https%3A%2F%2Fico.hugeicons.com%2Farrow-down-01-stroke-standard%403x.webp%3Fv%3D3.0&w=48&q=75"
+                            alt=""></li>
+
+                    <li><span>Pricing</span><img width="14" height="14"
+                            src="https://hugeicons.com/_next/image?url=https%3A%2F%2Fico.hugeicons.com%2Farrow-down-01-stroke-standard%403x.webp%3Fv%3D3.0&w=48&q=75"
+                            alt=""></li>
+
+                    <li><span>Resources</span> <img width="14" height="14"
+                            src="https://hugeicons.com/_next/image?url=https%3A%2F%2Fico.hugeicons.com%2Farrow-down-01-stroke-standard%403x.webp%3Fv%3D3.0&w=48&q=75"
+                            alt=""></li>
+
+                    <li><span>About Us </span><img width="14" height="14"
+                            src="https://hugeicons.com/_next/image?url=https%3A%2F%2Fico.hugeicons.com%2Farrow-down-01-stroke-standard%403x.webp%3Fv%3D3.0&w=48&q=75"
+                            alt=""></li>
+
+                </ul>
+            </div>
+
+        </nav>
+
+
+    </header>
+    <main>
+        <section class="first"><span>Download <b>UltraEdit</b> for windows <img src="" alt=""></span>
+            <div>Download and try UltraEdit before you buy it! This download includes the full windows version of the text editor</div>
+            <div>
+                <button class="btn">
+                    Download MAC OR LINUS Version
+                </button>
+            </div>
+        </section>
+        <section class="second">
+            <div class="Download">
+                <span>Download UltraEdit</span>
+                <span class="small">v2825.0.0.39(released 2025-08-06) | Latest changes</span>
+            </div>
+        </section>
+        <div class="grid">
+            <div class="item">
+                <div class="item-lang">English</div>
+                <button class="btn blue">Download 32-bit</button>
+                <button class="btn green">Download 64-bit </button>
+            </div>
+            <div class="item">
+                <div class="item-lang">Hindi</div>
+                <button class="btn blue">Download 32-bit</button>
+                <button class="btn green">Download 64-bit </button>
+            </div>
+            <div class="item">
+                 <div class="item-lang">marathi</div>
+                  <button class="btn blue">Download 32-bit</button>
+                <button class="btn green">Download 64-bit </button>
+            </div>
+            <div class="item">
+                <div class="item-lang">korean</div>
+                <button class="btn blue">Download 32-bit</button>
+                <button class="btn green">Download 64-bit </button>
+            </div>
+            <div class="item">
+                <div class="item-lang">chinies</div>
+                <button class="btn blue">Download 32-bit</button>
+                <button class="btn green">Download 64-bit </button>
+            </div>
+            <div class="item">
+                <div class="item-lang">UAE</div>
+                <button class="btn blue">Download 32-bit</button>
+                <button class="btn green">Download 64-bit </button>
+            </div>
+            <div class="item">
+                <div class="item-lang">hrvatski</div>
+                <button class="btn blue">Download 32-bit</button>
+                <button class="btn green">Download 64-bit </button>
+            </div>
+            <div class="item">
+                <div class="item-lang">french</div>
+                <button class="btn blue">Download 32-bit</button>
+                <button class="btn green">Download 64-bit </button>
+            </div>
+            <div class="item">
+                <div class="item-lang">japnese</div>
+                <button class="btn blue">Download 32-bit</button>
+                <button class="btn green">Download 64-bit </button>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

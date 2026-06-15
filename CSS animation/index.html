@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animation</title>
+    <style>
+        .container {
+            background-color: rgb(204, 80, 232);
+            height: 80vh;
+            width: 30vw;
+        }
+
+        .box {
+            width: 34px;
+            height: 45px;
+            /* background-color: rgb(109, 163, 213); */
+            /* animation: name duration timing-function delay iteration-count direction fill-mode; */
+            /* animation: identifier;
+            animation-duration: 3s;
+            animation-iteration-count: infinite;
+            animation-timing-function: ease-out;
+            animation-delay: 1s;
+            /* animation-direction: alternate-reverse; */
+            /* animation-play-state: paused; */
+            animation: identifier 3s ease-in-out 3s 1,
+            harry 3s ease-in-out 3s 1;
+        }
+
+        @keyframes identifier {
+            from {
+                background-color: rgb(234, 99, 99);
+            }
+
+            to {
+                transform: translate(1000px);
+                background-color: yellow;
+            }
+        }
+         /* multiple animation */
+        @keyframes harry {
+            0% {
+                transform: rotate(100deg);
+            }
+
+            20% {
+                transform: rotate(200deg);
+            }
+
+            50% {
+                transform: rotate(220deg);
+            }
+
+            80% {
+                transform: rotate(300deg);
+            }
+
+            100% {
+                transform: rotate(310deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box">
+            Box
+        </div>
+    </div>
+</body>
+
+</html>
